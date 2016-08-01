@@ -21,16 +21,20 @@ Movie Buff is an Application where you can create a free account and browse our 
 ```
 
 * Spring-Data-MongoDB
-`<dependency>
+```xml
+<dependency>
     <groupId>org.springframework.data</groupId>
     <artifactId>spring-data-mongodb</artifactId>
     <version>1.9.2.RELEASE</version>
- </dependency>`
+ </dependency>
+```
 
 * Jackson
-`<dependency>
+```xml
+<dependency>
     <groupId>com.fasterxml.jackson.core</groupId>
     <artifactId>jackson-databind</artifactId>
     <version>2.7.3</version>
- </dependency>`
+ </dependency>
+```
 
