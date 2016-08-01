@@ -1,4 +1,4 @@
-# ## Welcome to the MovieBuff wiki!
+# Welcome to the MovieBuff wiki!
 
 Movie Buff is an Application where you can create a free account and browse our limited number movies. As days pass by our list of movies also grow, so be patient. MovieBuff is an excellent application. It has several features, that are yet to be implemented, but in a near future you will be able to access feature like actually streaming some movies. 
 
