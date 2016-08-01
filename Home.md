@@ -12,11 +12,13 @@ Movie Buff is an Application where you can create a free account and browse our 
 ## This project is built using Maven
 ### Dependencies Used are
 * Spring-MVC
-       `<dependency>
-            <groupId>org.springframework</groupId>
-            <artifactId>spring-webmvc</artifactId>
-            <version>4.3.1.RELEASE</version>
-        </dependency>`
+```xml
+<dependency>
+     <groupId>org.springframework</groupId>
+     <artifactId>spring-webmvc</artifactId>
+     <version>4.3.1.RELEASE</version>
+</dependency>
+```
 
 * Spring-Data-MongoDB
 `<dependency>
